@@ -1,0 +1,9 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+venv/
+.env
+pexels_settings.json
+pexels_history_db.json
+İndirilenler/
+*.exe

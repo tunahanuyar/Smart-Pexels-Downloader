@@ -1,0 +1,2 @@
+requests
+# tkinter standart kütüphanedir, kurulum gerektirmez.
